@@ -1,0 +1,22 @@
+*:root {
+    /* Paleta Principal */
+    --primary: #ff6b9d; /* Rosa vibrante (para "Verdad") */
+    --secondary: #4ecdc4; /* Turquesa (para "Reto") */
+    --accent: #ffe66d; /* Amarillo suave (acentos, ruleta) */
+
+    /* Neutrales */
+    --background: #f7f7f7; /* Gris muy claro */
+    --surface: #ffffff; /* Blanco puro (cards, modals) */
+    --text-primary: #2d3436; /* Gris oscuro para texto */
+    --text-secondary: #636e72; /* Gris medio */
+
+    /* Categorías */
+    --suave: #a8e6cf; /* Verde menta (suave) */
+    --medio: #ffd93d; /* Amarillo (medio) */
+    --picante: #ff6b6b; /* Rojo coral (picante) */
+
+    /* Estados */
+    --success: #6bcf7f;
+    --error: #ff6b6b;
+    --disabled: #dfe6e9;
+}
