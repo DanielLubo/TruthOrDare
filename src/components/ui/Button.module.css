@@ -1,0 +1,42 @@
+.btn {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    display: inline-flex;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.2s ease;
+}
+
+.primary {
+    background: var(--primary);
+    color: white;
+}
+
+.secondary {
+    background: var(--secondary);
+    color: white;
+}
+
+.outlined {
+    background: transparent;
+    border: 2px solid var(--text);
+    color: var(--text);
+}
+
+.btn:hover:not(:disabled) {
+    filter: brightness(0.9);
+}
+
+.btn:active:not(:disabled) {
+    transform: scale(0.98);
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    filter: none;
+}

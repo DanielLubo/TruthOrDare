@@ -1,0 +1,17 @@
+:root {
+    /* Colores principales */
+    --primary: #ff6890;
+    --secondary: #4ecdc4;
+    --accent: #ffe66d;
+
+    /* Neutrales */
+    --bg: #f7f7f7;
+    --surface: #ffffff;
+    --text: #2d3436;
+    --text-light: #636e72;
+
+    /* Categorias */
+    --suave: #a8e6cf;
+    --medio: #ffd93d;
+    --picante: #ff6b6b;
+}

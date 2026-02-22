@@ -1,10 +1,11 @@
+import { PlayerRegistration } from './components/PlayerRegistration';
+
 function App() {
     return (
-        <>
-            <div>
-                <h1>Hola mundo</h1>
-            </div>
-        </>
+        <div style={{ padding: '20px' }}>
+            <h1>Hola mundo</h1>
+            <PlayerRegistration />
+        </div>
     );
 }
 
